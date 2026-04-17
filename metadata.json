@@ -1,0 +1,5 @@
+{
+  "name": "Global 9AM Check-In",
+  "description": "Check in to record your location and learn a cultural saying from a part of the world where it's currently 9 AM.",
+  "requestFramePermissions": ["geolocation"]
+}
